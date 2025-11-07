@@ -1,0 +1,11 @@
+{
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "n_estimators": 200
+  },
+  "best_cv_mse": 30.199241331939238,
+  "test_mse": 55.54330219378327,
+  "test_mae": 6.878371991766732,
+  "test_r2": 0.9225540012984286
+}
